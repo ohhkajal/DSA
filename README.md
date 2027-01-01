@@ -264,6 +264,7 @@
 | [0162-find-peak-element](https://github.com/ohhkajal/DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ohhkajal/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ohhkajal/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/ohhkajal/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/ohhkajal/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/ohhkajal/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0704-binary-search](https://github.com/ohhkajal/DSA/tree/master/0704-binary-search) |
@@ -1111,4 +1112,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ohhkajal/DSA/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ohhkajal/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
